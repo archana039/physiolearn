@@ -1,0 +1,24 @@
+{
+ "name": "physiolearn",
+ "version": "2.0.0",
+ "private": true,
+ "author": "A3",
+ "type": "module",
+ "scripts": {
+  "deploy": "wrangler deploy",
+  "dev": "wrangler dev"
+ },
+ "devDependencies": {
+  "wrangler": "^4.50.0"
+ },
+ "cloudflare": {
+  "bindings": {
+   "ADMIN_CODE": {
+    "description": "A long secret you make up (12 characters or more). Type it once when you create your own account: that makes you the admin."
+   },
+   "GEMINI_API_KEY": {
+    "description": "Your free Google Gemini key from aistudio.google.com/apikey. It stays on the server and is never shown to anyone."
+   }
+  }
+ }
+}

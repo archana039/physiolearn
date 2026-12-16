@@ -1,0 +1,4 @@
+# A long secret you make up (12 characters or more). You type it once to become the admin.
+ADMIN_CODE=make-up-a-long-secret-of-your-own
+# Free key from aistudio.google.com. No card is needed. Do not turn on billing.
+GEMINI_API_KEY=paste-your-free-gemini-key-here

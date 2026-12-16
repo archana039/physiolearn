@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "physiolearn",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-06-01",
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*", "/_blob/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "physiolearn" }],
+  "kv_namespaces": [{ "binding": "STORE" }],
+  "ai": { "binding": "AI" },
+  "observability": { "enabled": true }
+}
